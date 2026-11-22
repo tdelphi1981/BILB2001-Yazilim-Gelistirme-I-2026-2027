@@ -20,6 +20,7 @@ Materyaller her hafta eklenir. Her haftanın ilk yayımlandığı hâl `haftaNN`
 | 6 | Kalıtım ve Kompozisyon | [PDF](ders-notu/Hafta06_Kalitim_ve_Kompozisyon.pdf) | [Slayt](slides/Hafta06_Kalitim_ve_Kompozisyon.pdf) | [Lab](labs/Lab06_Kalitim_ve_Kompozisyon.pdf) | [Özet](cheatsheets/Hafta06_Kalitim_ve_Kompozisyon.pdf) | [Quiz](quizzes/Hafta06_Ogrenci.pdf) | [Kod](kod_ornekleri/hafta06) |
 | 7 | Çokbiçimlilik | [PDF](ders-notu/Hafta07_Cokbicimlilik.pdf) | [Slayt](slides/Hafta07_Cokbicimlilik.pdf) | [Lab](labs/Lab07_Cokbicimlilik.pdf) | [Özet](cheatsheets/Hafta07_Cokbicimlilik.pdf) | [Quiz](quizzes/Hafta07_Ogrenci.pdf) | [Kod](kod_ornekleri/hafta07) |
 | 8 | Şablonlar I | [PDF](ders-notu/Hafta08_Sablonlar_I.pdf) | [Slayt](slides/Hafta08_Sablonlar_I.pdf) | [Lab](labs/Lab08_Sablonlar_I.pdf) | [Özet](cheatsheets/Hafta08_Sablonlar_I.pdf) | [Quiz](quizzes/Hafta08_Ogrenci.pdf) | [Kod](kod_ornekleri/hafta08) |
+| 10 | Şablonlar II ve Yineleyiciler | [PDF](ders-notu/Hafta10_Sablonlar_II_ve_Yineleyiciler.pdf) | [Slayt](slides/Hafta10_Sablonlar_II_ve_Yineleyiciler.pdf) | [Lab](labs/Lab10_Sablonlar_II_ve_Yineleyiciler.pdf) | [Özet](cheatsheets/Hafta10_Sablonlar_II_ve_Yineleyiciler.pdf) | [Quiz](quizzes/Hafta10_Ogrenci.pdf) | [Kod](kod_ornekleri/hafta10) |
 
 ## Klasörler
 
