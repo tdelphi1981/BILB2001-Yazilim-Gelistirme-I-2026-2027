@@ -23,6 +23,7 @@ Materyaller her hafta eklenir. Her haftanın ilk yayımlandığı hâl `haftaNN`
 | 10 | Şablonlar II ve Yineleyiciler | [PDF](ders-notu/Hafta10_Sablonlar_II_ve_Yineleyiciler.pdf) | [Slayt](slides/Hafta10_Sablonlar_II_ve_Yineleyiciler.pdf) | [Lab](labs/Lab10_Sablonlar_II_ve_Yineleyiciler.pdf) | [Özet](cheatsheets/Hafta10_Sablonlar_II_ve_Yineleyiciler.pdf) | [Quiz](quizzes/Hafta10_Ogrenci.pdf) | [Kod](kod_ornekleri/hafta10) |
 | 11 | Ağaçlar I — Özyineleme ve Öbek | [PDF](ders-notu/Hafta11_Agaclar_I_Ozyineleme_ve_Obek.pdf) | [Slayt](slides/Hafta11_Agaclar_I_Ozyineleme_ve_Obek.pdf) | [Lab](labs/Lab11_Agaclar_I_Ozyineleme_ve_Obek.pdf) | [Özet](cheatsheets/Hafta11_Agaclar_I_Ozyineleme_ve_Obek.pdf) | [Quiz](quizzes/Hafta11_Ogrenci.pdf) | [Kod](kod_ornekleri/hafta11) |
 | 12 | İkili Arama Ağacı ve Gezinmeler | [PDF](ders-notu/Hafta12_Ikili_Arama_Agaci_ve_Gezinmeler.pdf) | [Slayt](slides/Hafta12_Ikili_Arama_Agaci_ve_Gezinmeler.pdf) | [Lab](labs/Lab12_Ikili_Arama_Agaci_ve_Gezinmeler.pdf) | [Özet](cheatsheets/Hafta12_Ikili_Arama_Agaci_ve_Gezinmeler.pdf) | [Quiz](quizzes/Hafta12_Ogrenci.pdf) | [Kod](kod_ornekleri/hafta12) |
+| 13 | Hash Tabloları | [PDF](ders-notu/Hafta13_Hash_Tablolari.pdf) | [Slayt](slides/Hafta13_Hash_Tablolari.pdf) | [Lab](labs/Lab13_Hash_Tablolari.pdf) | [Özet](cheatsheets/Hafta13_Hash_Tablolari.pdf) | [Quiz](quizzes/Hafta13_Ogrenci.pdf) | [Kod](kod_ornekleri/hafta13) |
 
 ## Klasörler
 
